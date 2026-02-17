@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "No Duplicate Tabs",
+  "version": "1.0",
+  "description": "Closes new tabs if the URL is already open in another tab or window.",
+  "permissions": [
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
